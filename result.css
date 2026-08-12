@@ -1,0 +1,1172 @@
+/* =====================================================
+   FUSTA RESULT MANAGEMENT PORTAL
+   RESULT PAGE STYLES
+   ===================================================== */
+
+
+/* =========================
+   RESET
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+
+    background: #f4f7f5;
+
+    color: #172033;
+
+    line-height: 1.5;
+}
+
+
+/* =========================
+   HEADER
+   ========================= */
+
+.result-header {
+    min-height: 82px;
+
+    padding: 14px 6%;
+
+    background: #ffffff;
+
+    border-bottom: 1px solid #e2e7e4;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.header-brand {
+    display: flex;
+
+    align-items: center;
+
+    gap: 14px;
+}
+
+
+.header-brand img {
+    width: 55px;
+
+    height: 55px;
+
+    object-fit: contain;
+}
+
+
+.header-brand h1 {
+    max-width: 650px;
+
+    font-size: 16px;
+
+    line-height: 1.25;
+
+    color: #123c2b;
+}
+
+
+.header-brand p {
+    margin-top: 3px;
+
+    color: #7a8490;
+
+    font-size: 11px;
+}
+
+
+/* =========================
+   BACK BUTTON
+   ========================= */
+
+.back-button {
+    padding: 10px 15px;
+
+    border: 1px solid #d8e4dc;
+
+    border-radius: 8px;
+
+    color: #087443;
+
+    background: #ffffff;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: 0.25s;
+}
+
+
+.back-button:hover {
+    background: #087443;
+
+    color: #ffffff;
+}
+
+
+/* =========================
+   MAIN CONTAINER
+   ========================= */
+
+.result-container {
+    width: min(1200px, 92%);
+
+    margin: 0 auto;
+
+    padding: 40px 0 70px;
+}
+
+
+/* =========================
+   PAGE TITLE
+   ========================= */
+
+.page-title {
+    margin-bottom: 25px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.page-title > div:first-child span {
+    color: #087443;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+}
+
+
+.page-title h2 {
+    margin-top: 5px;
+
+    color: #172033;
+
+    font-size: 30px;
+}
+
+
+.page-title p {
+    margin-top: 5px;
+
+    color: #7a8490;
+
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESULT ACTIONS
+   ========================= */
+
+.result-actions {
+    display: flex;
+
+    gap: 10px;
+}
+
+
+.result-actions button {
+    padding: 11px 16px;
+
+    border-radius: 8px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+
+.print-button {
+    background: #ffffff;
+
+    color: #087443;
+
+    border: 1px solid #cfe0d5;
+}
+
+
+.print-button:hover {
+    background: #eef8f2;
+}
+
+
+.download-button {
+    background: #087443;
+
+    color: #ffffff;
+
+    border: 1px solid #087443;
+}
+
+
+.download-button:hover {
+    background: #065c35;
+}
+
+
+/* =========================
+   FILTER CARD
+   ========================= */
+
+.filter-card {
+    margin-bottom: 25px;
+
+    padding: 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e3e8e5;
+
+    border-radius: 12px;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    gap: 18px;
+}
+
+
+.filter-group {
+    flex: 1;
+}
+
+
+.filter-group label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #606b79;
+
+    font-size: 10px;
+
+    font-weight: 800;
+}
+
+
+.filter-group select {
+    width: 100%;
+
+    padding: 12px;
+
+    background: #fafbfc;
+
+    border: 1px solid #dce2df;
+
+    border-radius: 8px;
+
+    color: #293449;
+
+    font-size: 12px;
+
+    outline: none;
+}
+
+
+.filter-group select:focus {
+    border-color: #087443;
+
+    box-shadow:
+        0 0 0 3px rgba(8,116,67,0.08);
+}
+
+
+.view-result-button {
+    padding: 12px 22px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #087443;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition: 0.25s;
+}
+
+
+.view-result-button:hover {
+    background: #065c35;
+}
+
+
+/* =====================================================
+   RESULT DOCUMENT
+   ===================================================== */
+
+.result-document {
+    background: #ffffff;
+
+    border: 1px solid #dfe5e1;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 10px 35px rgba(15, 35, 25, 0.06);
+}
+
+
+/* =========================
+   DOCUMENT HEADER
+   ========================= */
+
+.document-header {
+    padding: 30px 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    text-align: center;
+
+    border-bottom: 4px solid #087443;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #ffffff,
+            #f8fbf9
+        );
+}
+
+
+.document-header img {
+    width: 82px;
+
+    height: 82px;
+
+    object-fit: contain;
+}
+
+
+.document-header h2 {
+    max-width: 700px;
+
+    color: #123c2b;
+
+    font-size: 18px;
+
+    line-height: 1.3;
+}
+
+
+.document-header p {
+    margin-top: 4px;
+
+    color: #5f6b65;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+.document-header h3 {
+    margin-top: 12px;
+
+    color: #087443;
+
+    font-size: 13px;
+
+    letter-spacing: 1.2px;
+}
+
+
+/* =========================
+   STUDENT INFORMATION
+   ========================= */
+
+.student-information {
+    padding: 25px 35px;
+
+    display: flex;
+
+    gap: 25px;
+
+    border-bottom: 1px solid #e7ebe8;
+}
+
+
+.student-photo {
+    width: 85px;
+
+    flex-shrink: 0;
+}
+
+
+.student-photo div {
+    width: 85px;
+
+    height: 100px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border: 1px solid #cfd9d3;
+
+    background: #eef5f1;
+
+    color: #087443;
+
+    font-size: 22px;
+
+    font-weight: 800;
+}
+
+
+.student-details {
+    flex: 1;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px 30px;
+}
+
+
+.student-details span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #89938e;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+}
+
+
+.student-details strong {
+    color: #293449;
+
+    font-size: 12px;
+}
+
+
+/* =========================
+   SEMESTER HEADING
+   ========================= */
+
+.semester-heading {
+    padding: 22px 35px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    background: #fbfcfb;
+
+    border-bottom: 1px solid #e7ebe8;
+}
+
+
+.semester-heading > div > span {
+    color: #89938e;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+
+.semester-heading h3 {
+    margin-top: 3px;
+
+    color: #172033;
+
+    font-size: 16px;
+}
+
+
+.result-status {
+    padding: 7px 10px;
+
+    background: #e7f5ec;
+
+    color: #087443;
+
+    border-radius: 20px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+}
+
+
+/* =====================================================
+   RESULT TABLE
+   ===================================================== */
+
+.result-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.result-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 750px;
+}
+
+
+.result-table th {
+    padding: 13px 15px;
+
+    background: #123c2b;
+
+    color: #ffffff;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    text-align: left;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.3px;
+}
+
+
+.result-table th:first-child,
+.result-table td:first-child {
+    text-align: center;
+
+    width: 55px;
+}
+
+
+.result-table th:nth-child(4),
+.result-table th:nth-child(5),
+.result-table th:nth-child(6),
+.result-table th:nth-child(7),
+.result-table td:nth-child(4),
+.result-table td:nth-child(5),
+.result-table td:nth-child(6),
+.result-table td:nth-child(7) {
+    text-align: center;
+}
+
+
+.result-table td {
+    padding: 13px 15px;
+
+    border-bottom: 1px solid #edf0ee;
+
+    color: #65706a;
+
+    font-size: 11px;
+}
+
+
+.result-table tbody tr:hover {
+    background: #f8fbf9;
+}
+
+
+.result-table td strong {
+    color: #293449;
+
+    font-size: 11px;
+}
+
+
+/* =========================
+   GRADES
+   ========================= */
+
+.grade {
+    width: 27px;
+
+    height: 27px;
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 6px;
+
+    font-size: 10px;
+
+    font-weight: 800;
+}
+
+
+.grade-a {
+    background: #e3f5ea;
+
+    color: #087443;
+}
+
+
+.grade-b {
+    background: #e8f0ff;
+
+    color: #2658a4;
+}
+
+
+.grade-c {
+    background: #fff1db;
+
+    color: #a35c00;
+}
+
+
+.grade-d {
+    background: #fff0f0;
+
+    color: #b42318;
+}
+
+
+.grade-f {
+    background: #fde8e8;
+
+    color: #b42318;
+}
+
+
+/* =====================================================
+   RESULT SUMMARY
+   ===================================================== */
+
+.result-summary {
+    padding: 25px 35px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 15px;
+
+    background: #fafcfb;
+}
+
+
+.summary-card {
+    padding: 17px;
+
+    border: 1px solid #e0e8e3;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+}
+
+
+.summary-card span {
+    display: block;
+
+    color: #8a948f;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.7px;
+}
+
+
+.summary-card strong {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #293449;
+
+    font-size: 22px;
+}
+
+
+.summary-card.highlight {
+    border-color: #aad0ba;
+
+    background: #eef8f2;
+}
+
+
+.summary-card.highlight strong {
+    color: #087443;
+}
+
+
+/* =====================================================
+   ACADEMIC STATUS
+   ===================================================== */
+
+.academic-status {
+    margin: 0 35px;
+
+    padding: 17px 20px;
+
+    border: 1px solid #dce8e0;
+
+    border-radius: 8px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    background: #f7fbf8;
+}
+
+
+.academic-status > div:first-child span {
+    display: block;
+
+    color: #8a948f;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+}
+
+
+.academic-status > div:first-child strong {
+    display: block;
+
+    margin-top: 3px;
+
+    color: #087443;
+
+    font-size: 13px;
+}
+
+
+.status-approved {
+    padding: 7px 12px;
+
+    background: #e3f5ea;
+
+    border-radius: 20px;
+
+    color: #087443;
+
+    font-size: 9px;
+
+    font-weight: 800;
+}
+
+
+/* =====================================================
+   SIGNATURES
+   ===================================================== */
+
+.signature-section {
+    padding: 65px 35px 30px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 40px;
+}
+
+
+.signature-box {
+    text-align: center;
+}
+
+
+.signature-line {
+    width: 85%;
+
+    margin: 0 auto 8px;
+
+    border-top: 1px solid #7f8984;
+}
+
+
+.signature-box strong {
+    display: block;
+
+    color: #4c5752;
+
+    font-size: 10px;
+}
+
+
+.signature-box span {
+    display: block;
+
+    margin-top: 2px;
+
+    color: #929b97;
+
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   DOCUMENT FOOTER
+   ===================================================== */
+
+.document-footer {
+    padding: 15px 35px;
+
+    border-top: 1px solid #e5eae7;
+
+    background: #fafcfb;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+
+.document-footer p {
+    color: #929b97;
+
+    font-size: 8px;
+}
+
+
+/* =====================================================
+   TABLET
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .result-container {
+        width: 94%;
+    }
+
+
+    .student-details {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .result-summary {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+
+    .signature-section {
+        grid-template-columns:
+            repeat(3, 1fr);
+
+        gap: 20px;
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .result-header {
+        padding: 12px 5%;
+    }
+
+
+    .header-brand h1 {
+        max-width: 260px;
+
+        font-size: 12px;
+    }
+
+
+    .header-brand p {
+        font-size: 9px;
+    }
+
+
+    .header-brand img {
+        width: 45px;
+
+        height: 45px;
+    }
+
+
+    .back-button {
+        padding: 8px 10px;
+
+        font-size: 10px;
+    }
+
+
+    .result-container {
+        width: 94%;
+
+        padding-top: 25px;
+    }
+
+
+    .page-title {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .page-title h2 {
+        font-size: 25px;
+    }
+
+
+    .result-actions {
+        width: 100%;
+    }
+
+
+    .result-actions button {
+        flex: 1;
+    }
+
+
+    .filter-card {
+        align-items: stretch;
+
+        flex-direction: column;
+
+        gap: 14px;
+    }
+
+
+    .view-result-button {
+        width: 100%;
+    }
+
+
+    .document-header {
+        padding: 25px 15px;
+
+        flex-direction: column;
+
+        gap: 10px;
+    }
+
+
+    .document-header img {
+        width: 65px;
+
+        height: 65px;
+    }
+
+
+    .document-header h2 {
+        font-size: 13px;
+    }
+
+
+    .document-header h3 {
+        font-size: 10px;
+    }
+
+
+    .student-information {
+        padding: 20px;
+
+        flex-direction: column;
+
+        align-items: center;
+    }
+
+
+    .student-details {
+        width: 100%;
+
+        grid-template-columns: 1fr;
+
+        text-align: center;
+
+        gap: 14px;
+    }
+
+
+    .semester-heading {
+        padding: 18px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .result-summary {
+        padding: 20px;
+
+        grid-template-columns: 1fr;
+    }
+
+
+    .academic-status {
+        margin: 0 20px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    .signature-section {
+        padding: 45px 20px 25px;
+
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+
+    .document-footer {
+        padding: 15px 20px;
+
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+}
+
+
+/* =====================================================
+   PRINT
+   ===================================================== */
+
+@media print {
+
+    body {
+        background: #ffffff;
+    }
+
+
+    .result-header,
+    .page-title,
+    .filter-card {
+        display: none !important;
+    }
+
+
+    .result-container {
+        width: 100%;
+
+        padding: 0;
+    }
+
+
+    .result-document {
+        border: none;
+
+        border-radius: 0;
+
+        box-shadow: none;
+    }
+
+
+    .result-table th {
+        background: #123c2b !important;
+
+        color: #ffffff !important;
+
+        -webkit-print-color-adjust: exact;
+
+        print-color-adjust: exact;
+    }
+
+
+    .summary-card.highlight,
+    .academic-status,
+    .result-status {
+        -webkit-print-color-adjust: exact;
+
+        print-color-adjust: exact;
+    }
+
+
+    @page {
+        size: A4;
+
+        margin: 12mm;
+    }
+
+}

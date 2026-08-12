@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Student Academic Result - Federal University of Science and Technology, Ankpa, Kogi State">
+
+    <title>
+        My Result | FUSTA Result Management Portal
+    </title>
+
+    <link rel="stylesheet" href="result.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         HEADER
+         ========================================= -->
+
+    <header class="result-header">
+
+        <div class="header-brand">
+
+            <img
+                src="images/logo.png"
+                alt="University Logo"
+            >
+
+            <div>
+
+                <h1>
+                    Federal University of Science and Technology,
+                    Ankpa, Kogi State
+                </h1>
+
+                <p>
+                    Student Result Management Portal
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <a
+            href="dashboard.html"
+            class="back-button"
+        >
+            ← Dashboard
+        </a>
+
+    </header>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+         ========================================= -->
+
+    <main class="result-container">
+
+
+        <!-- PAGE TITLE -->
+
+        <section class="page-title">
+
+            <div>
+
+                <span>
+                    ACADEMIC RECORD
+                </span>
+
+                <h2>
+                    Student Result
+                </h2>
+
+                <p>
+                    View your academic performance and semester result.
+                </p>
+
+            </div>
+
+
+            <div class="result-actions">
+
+                <button
+                    type="button"
+                    id="printResult"
+                    class="print-button"
+                >
+                    🖨 Print Result
+                </button>
+
+                <button
+                    type="button"
+                    id="downloadResult"
+                    class="download-button"
+                >
+                    ↓ Download
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             FILTERS
+             ========================================= -->
+
+        <section class="filter-card">
+
+            <div class="filter-group">
+
+                <label for="academicSession">
+                    Academic Session
+                </label>
+
+                <select id="academicSession">
+
+                    <option value="2025/2026">
+                        2025/2026
+                    </option>
+
+                    <option value="2024/2025">
+                        2024/2025
+                    </option>
+
+                    <option value="2023/2024">
+                        2023/2024
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label for="semester">
+                    Semester
+                </label>
+
+                <select id="semester">
+
+                    <option value="first">
+                        First Semester
+                    </option>
+
+                    <option value="second">
+                        Second Semester
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="viewResultButton"
+                class="view-result-button"
+            >
+                View Result
+            </button>
+
+        </section>
+
+
+
+        <!-- =========================================
+             RESULT DOCUMENT
+             ========================================= -->
+
+        <section
+            class="result-document"
+            id="resultDocument"
+        >
+
+
+            <!-- UNIVERSITY HEADER -->
+
+            <div class="document-header">
+
+                <img
+                    src="images/logo.png"
+                    alt="University Logo"
+                >
+
+                <div>
+
+                    <h2>
+                        FEDERAL UNIVERSITY OF SCIENCE
+                        AND TECHNOLOGY, ANKPA
+                    </h2>
+
+                    <p>
+                        KOGI STATE, NIGERIA
+                    </p>
+
+                    <h3>
+                        STUDENT ACADEMIC RESULT
+                    </h3>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- STUDENT INFORMATION -->
+
+            <div class="student-information">
+
+                <div class="student-photo">
+
+                    <div>
+                        AS
+                    </div>
+
+                </div>
+
+
+                <div class="student-details">
+
+                    <div>
+
+                        <span>
+                            STUDENT NAME
+                        </span>
+
+                        <strong>
+                            Abubakar Salihu
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            MATRICULATION NUMBER
+                        </span>
+
+                        <strong>
+                            FUSTA/CSC/001
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            DEPARTMENT
+                        </span>
+
+                        <strong>
+                            Computer Science
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            FACULTY
+                        </span>
+
+                        <strong>
+                            Computing
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            LEVEL
+                        </span>
+
+                        <strong>
+                            300 Level
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            SESSION
+                        </span>
+
+                        <strong id="displaySession">
+                            2025/2026
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- SEMESTER TITLE -->
+
+            <div class="semester-heading">
+
+                <div>
+
+                    <span>
+                        ACADEMIC SESSION
+                    </span>
+
+                    <h3 id="displaySemester">
+                        First Semester Result
+                    </h3>
+
+                </div>
+
+                <span class="result-status">
+                    RESULT PUBLISHED
+                </span>
+
+            </div>
+
+
+
+            <!-- RESULT TABLE -->
+
+            <div class="result-table-wrapper">
+
+                <table
+                    class="result-table"
+                    id="resultTable"
+                >
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                S/N
+                            </th>
+
+                            <th>
+                                Course Code
+                            </th>
+
+                            <th>
+                                Course Title
+                            </th>
+
+                            <th>
+                                Unit
+                            </th>
+
+                            <th>
+                                Score
+                            </th>
+
+                            <th>
+                                Grade
+                            </th>
+
+                            <th>
+                                Grade Point
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+
+                        <tr>
+
+                            <td>
+                                1
+                            </td>
+
+                            <td>
+                                <strong>
+                                    CSC301
+                                </strong>
+                            </td>
+
+                            <td>
+                                Web Development
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                            <td>
+                                78
+                            </td>
+
+                            <td>
+                                <span class="grade grade-a">
+                                    A
+                                </span>
+                            </td>
+
+                            <td>
+                                5.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                2
+                            </td>
+
+                            <td>
+                                <strong>
+                                    CSC303
+                                </strong>
+                            </td>
+
+                            <td>
+                                Database Systems
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                            <td>
+                                72
+                            </td>
+
+                            <td>
+                                <span class="grade grade-a">
+                                    A
+                                </span>
+                            </td>
+
+                            <td>
+                                5.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                3
+                            </td>
+
+                            <td>
+                                <strong>
+                                    CSC305
+                                </strong>
+                            </td>
+
+                            <td>
+                                Data Structures and Algorithms
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                            <td>
+                                69
+                            </td>
+
+                            <td>
+                                <span class="grade grade-b">
+                                    B
+                                </span>
+                            </td>
+
+                            <td>
+                                4.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                4
+                            </td>
+
+                            <td>
+                                <strong>
+                                    MTH301
+                                </strong>
+                            </td>
+
+                            <td>
+                                Mathematics III
+                            </td>
+
+                            <td>
+                                3
+                            </td>
+
+                            <td>
+                                64
+                            </td>
+
+                            <td>
+                                <span class="grade grade-b">
+                                    B
+                                </span>
+                            </td>
+
+                            <td>
+                                4.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                5
+                            </td>
+
+                            <td>
+                                <strong>
+                                    GST301
+                                </strong>
+                            </td>
+
+                            <td>
+                                Entrepreneurship Studies
+                            </td>
+
+                            <td>
+                                2
+                            </td>
+
+                            <td>
+                                58
+                            </td>
+
+                            <td>
+                                <span class="grade grade-c">
+                                    C
+                                </span>
+                            </td>
+
+                            <td>
+                                3.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                6
+                            </td>
+
+                            <td>
+                                <strong>
+                                    CSC307
+                                </strong>
+                            </td>
+
+                            <td>
+                                Computer Networks
+                            </td>
+
+                            <td>
+                                2
+                            </td>
+
+                            <td>
+                                61
+                            </td>
+
+                            <td>
+                                <span class="grade grade-b">
+                                    B
+                                </span>
+                            </td>
+
+                            <td>
+                                4.0
+                            </td>
+
+                        </tr>
+
+
+                        <tr>
+
+                            <td>
+                                7
+                            </td>
+
+                            <td>
+                                <strong>
+                                    CSC309
+                                </strong>
+                            </td>
+
+                            <td>
+                                Operating Systems
+                            </td>
+
+                            <td>
+                                2
+                            </td>
+
+                            <td>
+                                55
+                            </td>
+
+                            <td>
+                                <span class="grade grade-c">
+                                    C
+                                </span>
+                            </td>
+
+                            <td>
+                                3.0
+                            </td>
+
+                        </tr>
+
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 RESULT SUMMARY
+                 ========================================= -->
+
+            <div class="result-summary">
+
+
+                <div class="summary-card">
+
+                    <span>
+                        TOTAL CREDIT UNITS
+                    </span>
+
+                    <strong>
+                        18
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <span>
+                        TOTAL GRADE POINT
+                    </span>
+
+                    <strong>
+                        77.0
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card highlight">
+
+                    <span>
+                        SEMESTER GPA
+                    </span>
+
+                    <strong>
+                        4.28
+                    </strong>
+
+                </div>
+
+
+                <div class="summary-card">
+
+                    <span>
+                        CUMULATIVE CGPA
+                    </span>
+
+                    <strong>
+                        4.18
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 ACADEMIC STATUS
+                 ========================================= -->
+
+            <div class="academic-status">
+
+                <div>
+
+                    <span>
+                        ACADEMIC STATUS
+                    </span>
+
+                    <strong>
+                        Good Standing
+                    </strong>
+
+                </div>
+
+
+                <div class="status-approved">
+
+                    ✓ Result Approved
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 SIGNATURE AREA
+                 ========================================= -->
+
+            <div class="signature-section">
+
+                <div class="signature-box">
+
+                    <div class="signature-line"></div>
+
+                    <strong>
+                        Head of Department
+                    </strong>
+
+                    <span>
+                        Computer Science
+                    </span>
+
+                </div>
+
+
+                <div class="signature-box">
+
+                    <div class="signature-line"></div>
+
+                    <strong>
+                        Academic Officer
+                    </strong>
+
+                    <span>
+                        Academic Affairs
+                    </span>
+
+                </div>
+
+
+                <div class="signature-box">
+
+                    <div class="signature-line"></div>
+
+                    <strong>
+                        Registrar
+                    </strong>
+
+                    <span>
+                        University Registry
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- DOCUMENT FOOTER -->
+
+            <div class="document-footer">
+
+                <p>
+                    This result is generated electronically by the
+                    FUSTA Result Management Portal.
+                </p>
+
+                <p>
+                    Generated: 12 August 2026
+                </p>
+
+            </div>
+
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================================
+         JAVASCRIPT
+         ========================================= -->
+
+    <script src="result.js"></script>
+
+
+</body>
+
+</html>

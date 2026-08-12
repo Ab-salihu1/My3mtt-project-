@@ -1,0 +1,894 @@
+/* =====================================================
+   FEDERAL UNIVERSITY OF SCIENCE AND TECHNOLOGY
+   ANKPA, KOGI STATE
+   RESULT MANAGEMENT PORTAL
+   ===================================================== */
+
+
+/* =====================
+   RESET
+   ===================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    color: #172033;
+    line-height: 1.6;
+}
+
+
+/* =====================
+   HEADER
+   ===================== */
+
+.header {
+    width: 100%;
+    min-height: 82px;
+    padding: 15px 6%;
+    background: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #e5e7eb;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+/* LOGO AREA */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.university-logo {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+
+.university-name h1 {
+    font-size: 17px;
+    line-height: 1.25;
+    font-weight: 700;
+    color: #123c2b;
+    max-width: 420px;
+}
+
+
+.university-name p {
+    margin-top: 3px;
+    font-size: 13px;
+    color: #687386;
+}
+
+
+/* =====================
+   NAVIGATION
+   ===================== */
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+
+.navigation a {
+    text-decoration: none;
+    color: #39445a;
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+
+.navigation a:hover {
+    color: #087443;
+}
+
+
+/* =====================
+   HERO
+   ===================== */
+
+.hero {
+    min-height: 650px;
+    padding: 80px 7%;
+
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 70px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #063b27 0%,
+            #087443 50%,
+            #0a9255 100%
+        );
+
+    position: relative;
+    overflow: hidden;
+}
+
+
+/* Decorative circles */
+
+.hero::before {
+    content: "";
+    width: 450px;
+    height: 450px;
+
+    border: 70px solid rgba(255,255,255,0.05);
+    border-radius: 50%;
+
+    position: absolute;
+    right: -180px;
+    top: -150px;
+}
+
+
+.hero::after {
+    content: "";
+    width: 300px;
+    height: 300px;
+
+    border: 50px solid rgba(255,255,255,0.04);
+    border-radius: 50%;
+
+    position: absolute;
+    left: -150px;
+    bottom: -150px;
+}
+
+
+/* =====================
+   HERO CONTENT
+   ===================== */
+
+.hero-content {
+    color: white;
+    position: relative;
+    z-index: 2;
+}
+
+
+.portal-label {
+    display: inline-block;
+
+    padding: 7px 14px;
+
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.2);
+
+    border-radius: 30px;
+
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+.hero-content h2 {
+    max-width: 650px;
+
+    margin-top: 20px;
+
+    font-size: clamp(38px, 5vw, 64px);
+
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+}
+
+
+.hero-content > p {
+    max-width: 580px;
+
+    margin-top: 25px;
+
+    font-size: 17px;
+
+    color: rgba(255,255,255,0.85);
+}
+
+
+/* =====================
+   HERO INFORMATION
+   ===================== */
+
+.hero-information {
+    display: flex;
+    gap: 45px;
+    margin-top: 45px;
+}
+
+
+.hero-information div {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.hero-information strong {
+    font-size: 21px;
+}
+
+
+.hero-information span {
+    font-size: 12px;
+    color: rgba(255,255,255,0.7);
+}
+
+
+/* =====================
+   LOGIN CARD
+   ===================== */
+
+.login-card {
+    background: #ffffff;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 25px 60px rgba(0,0,0,0.20);
+
+    position: relative;
+    z-index: 5;
+}
+
+
+.login-header {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+
+.login-logo img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+
+    margin-bottom: 12px;
+}
+
+
+.login-header h2 {
+    color: #172033;
+    font-size: 25px;
+}
+
+
+.login-header p {
+    margin-top: 5px;
+    color: #7a8495;
+    font-size: 13px;
+}
+
+
+/* =====================
+   FORM
+   ===================== */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+
+.form-group label,
+.password-label label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #293449;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    border: 1px solid #d9dee7;
+
+    border-radius: 9px;
+
+    background: #fafbfc;
+
+    color: #172033;
+
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+
+.form-group input:focus {
+    border-color: #087443;
+
+    background: #ffffff;
+
+    box-shadow:
+        0 0 0 3px rgba(8,116,67,0.1);
+}
+
+
+.form-group input::placeholder {
+    color: #a0a8b6;
+}
+
+
+/* =====================
+   PASSWORD LABEL
+   ===================== */
+
+.password-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.password-label a {
+    color: #087443;
+
+    font-size: 12px;
+
+    text-decoration: none;
+}
+
+
+.password-label a:hover {
+    text-decoration: underline;
+}
+
+
+/* =====================
+   REMEMBER
+   ===================== */
+
+.remember {
+    margin: 5px 0 22px;
+}
+
+
+.remember label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #667085;
+
+    font-size: 13px;
+
+    cursor: pointer;
+}
+
+
+.remember input {
+    accent-color: #087443;
+}
+
+
+/* =====================
+   LOGIN BUTTON
+   ===================== */
+
+.login-button {
+    width: 100%;
+
+    border: none;
+
+    padding: 14px;
+
+    border-radius: 9px;
+
+    background: #087443;
+
+    color: #ffffff;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.login-button:hover {
+    background: #065c35;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+        0 8px 20px rgba(8,116,67,0.25);
+}
+
+
+.login-button:active {
+    transform: translateY(0);
+}
+
+
+/* =====================
+   LOGIN MESSAGE
+   ===================== */
+
+.login-message {
+    margin-top: 12px;
+
+    text-align: center;
+
+    font-size: 13px;
+}
+
+
+/* =====================
+   ADMIN LOGIN
+   ===================== */
+
+.admin-login {
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid #edf0f4;
+
+    text-align: center;
+}
+
+
+.admin-login p {
+    color: #7a8495;
+    font-size: 12px;
+}
+
+
+.admin-login a {
+    display: inline-block;
+
+    margin-top: 5px;
+
+    color: #087443;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    text-decoration: none;
+}
+
+
+/* =====================
+   FEATURES
+   ===================== */
+
+.features {
+    padding: 90px 7%;
+
+    background: #ffffff;
+}
+
+
+.section-heading {
+    max-width: 650px;
+
+    margin: 0 auto 50px;
+
+    text-align: center;
+}
+
+
+.section-heading span {
+    color: #087443;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+
+.section-heading h2 {
+    margin-top: 10px;
+
+    color: #172033;
+
+    font-size: 38px;
+}
+
+
+.section-heading p {
+    margin-top: 12px;
+
+    color: #747e8f;
+
+    font-size: 15px;
+}
+
+
+/* =====================
+   FEATURE CONTAINER
+   ===================== */
+
+.feature-container {
+    max-width: 1150px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+
+/* =====================
+   FEATURE CARD
+   ===================== */
+
+.feature-card {
+    padding: 30px 25px;
+
+    background: #f8faf9;
+
+    border: 1px solid #e8eeea;
+
+    border-radius: 14px;
+
+    transition: 0.3s;
+}
+
+
+.feature-card:hover {
+    transform: translateY(-6px);
+
+    border-color: #b7d8c6;
+
+    box-shadow:
+        0 15px 35px rgba(0,0,0,0.07);
+}
+
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    background: #e5f3eb;
+
+    border-radius: 12px;
+
+    font-size: 22px;
+}
+
+
+.feature-card h3 {
+    color: #172033;
+
+    font-size: 17px;
+}
+
+
+.feature-card p {
+    margin-top: 10px;
+
+    color: #747e8f;
+
+    font-size: 13px;
+}
+
+
+/* =====================
+   HELP SECTION
+   ===================== */
+
+.help-section {
+    padding: 70px 7%;
+
+    background: #f4f7f5;
+}
+
+
+.help-content {
+    max-width: 850px;
+
+    margin: auto;
+
+    padding: 45px;
+
+    text-align: center;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    border: 1px solid #e3e9e5;
+}
+
+
+.help-content h2 {
+    color: #172033;
+
+    font-size: 30px;
+}
+
+
+.help-content p {
+    max-width: 600px;
+
+    margin: 12px auto 25px;
+
+    color: #747e8f;
+
+    font-size: 14px;
+}
+
+
+.help-content button {
+    border: none;
+
+    padding: 12px 25px;
+
+    background: #087443;
+
+    color: #ffffff;
+
+    border-radius: 8px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.help-content button:hover {
+    background: #065c35;
+}
+
+
+/* =====================
+   FOOTER
+   ===================== */
+
+.footer {
+    padding: 40px 7%;
+
+    background: #10251c;
+
+    color: #ffffff;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+.footer-logo {
+    width: 45px;
+    height: 45px;
+
+    object-fit: contain;
+
+    margin-bottom: 10px;
+}
+
+
+.footer h3 {
+    max-width: 450px;
+
+    font-size: 15px;
+}
+
+
+.footer p {
+    margin-top: 5px;
+
+    color: #aebbb4;
+
+    font-size: 12px;
+}
+
+
+/* =====================
+   MOBILE RESPONSIVE
+   ===================== */
+
+@media (max-width: 950px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        padding: 70px 6%;
+    }
+
+
+    .hero-content {
+        text-align: center;
+    }
+
+
+    .hero-content > p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+
+    .hero-information {
+        justify-content: center;
+    }
+
+
+    .login-card {
+        width: min(100%, 500px);
+
+        margin: auto;
+    }
+
+
+    .feature-container {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .header {
+        padding: 13px 5%;
+    }
+
+
+    .navigation {
+        display: none;
+    }
+
+
+    .university-name h1 {
+        font-size: 13px;
+        max-width: 260px;
+    }
+
+
+    .university-name p {
+        font-size: 11px;
+    }
+
+
+    .university-logo {
+        width: 45px;
+        height: 45px;
+    }
+
+
+    .hero {
+        padding: 55px 5%;
+    }
+
+
+    .hero-content h2 {
+        font-size: 39px;
+    }
+
+
+    .hero-information {
+        gap: 20px;
+    }
+
+
+    .login-card {
+        padding: 25px 20px;
+    }
+
+
+    .features {
+        padding: 65px 5%;
+    }
+
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+
+    .feature-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .help-section {
+        padding: 50px 5%;
+    }
+
+
+    .help-content {
+        padding: 35px 20px;
+    }
+
+
+    .footer {
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        text-align: left;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .hero-content h2 {
+        font-size: 33px;
+    }
+
+
+    .hero-information {
+        flex-wrap: wrap;
+    }
+
+
+    .hero-information div {
+        min-width: 80px;
+    }
+
+}
+
+.login-message.success {
+    color: #087443;
+}
+
+.login-message.error {
+    color: #d92d20;
+}
+
+.login-message.loading {
+    color: #667085;
+}
